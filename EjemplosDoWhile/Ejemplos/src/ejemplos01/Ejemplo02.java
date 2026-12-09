@@ -30,7 +30,8 @@ public class Ejemplo02 {
             System.out.println("Ingrese (s) si desea salir del ciclo ");
             salida = entrada.nextLine(); // si
             //   si == s == >
-            if (salida.equals("s")) { // f
+            if (salida.equals("s")|| salida.equals("si")|| salida.equals("yes")
+                || salida.equals("y")) { // f
                 bandera = false;
             }
             
