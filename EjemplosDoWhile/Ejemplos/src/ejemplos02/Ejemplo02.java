@@ -34,8 +34,10 @@ public class Ejemplo02 {
             System.out.println("Ingrese (s) si desea salir del ciclo ");
             salida = entrada.nextLine();
 
-            
-            
+            if (salida.equals("s")|| salida.equals("si")|| salida.equals("yes")
+                || salida.equals("y")) { // f
+                bandera = false;
+            } // con poner cualquiera de las 4 sale del ciclo porque solo necesita cumplir una condicion
 
         } while (bandera); // (bandera==true)
 
